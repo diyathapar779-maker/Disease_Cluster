@@ -1,51 +1,84 @@
-# Disease_Cluster
-An Unsupervised Machine Learning project that analyzes healthcare data to discover hidden patterns in patient conditions, comorbidities, and prescription trends using K-Means, DBSCAN, and Hierarchical Clustering. Clustering performance is evaluated using the Silhouette Score.
-Disease_Cluster
 
-Project Overview
+<div align="center">
 
-Disease_Cluster is an Unsupervised Machine Learning project designed to analyze healthcare data and identify hidden patterns in diseases, comorbidities, and prescription trends.
+# 🏥 Healthcare Comorbidity & Prescription Pattern Analyzer
 
-The project applies clustering algorithms such as K-Means, DBSCAN, and Hierarchical Clustering to group similar healthcare records. Model performance is evaluated using the Silhouette Score.
+### 🔬 Unsupervised Machine Learning | Healthcare Analytics
 
-Technologies Used
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge">
+<img src="https://img.shields.io/badge/Clustering-8A2BE2?style=for-the-badge">
+<img src="https://img.shields.io/badge/Healthcare-00A86B?style=for-the-badge">
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Streamlit
+**Discovering hidden patterns in healthcare data through clustering techniques.**
 
-Project Features
+</div>
 
+---
+
+## 📌 About The Project
+
+The Healthcare Comorbidity & Prescription Pattern Analyzer is an Unsupervised Machine Learning project designed to identify hidden patterns, patient similarities, comorbidities, and prescription trends in healthcare data.
+
+The project applies different clustering algorithms to group similar records and extract meaningful insights without predefined labels.
+
+## 🎯 Project Objectives
+
+- Identify hidden patterns in healthcare data.
+- Analyze patient similarities and comorbidities.
+- Explore prescription-related trends.
+- Apply clustering algorithms.
+- Evaluate clustering performance.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming |
+| NumPy | Numerical operations |
+| Pandas | Data manipulation |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine Learning |
+
+## 🤖 Algorithms Implemented
+
+- K-Means Clustering
+- DBSCAN Clustering
+- Hierarchical Clustering
+
+## 📊 Evaluation Metric
+
+**Silhouette Score** – Used to evaluate the quality of clustering and measure how well data points fit within their assigned clusters.
+
+## 🔍 Project Workflow
+
+1. Data Collection
+2. Data Cleaning & Preprocessing
+3. Exploratory Data Analysis (EDA)
+4. Feature Selection & Scaling
+5. Clustering Model Implementation
+6. Model Evaluation
+7. Result Visualization
+
+## 💡 Key Highlights
+
+- Unsupervised learning approach
 - Healthcare data analysis
-- Disease pattern identification
-- Comorbidity analysis
-- Prescription trend analysis
-- Clustering visualization
-- Silhouette Score evaluation
+- Multiple clustering techniques
+- Pattern discovery and visualization
+- Clustering performance evaluation
 
-Project Files
+## ⚠️ Disclaimer
 
-- "healthcare_app.py" – Streamlit application
-- "healthcare_dataset.csv" – Healthcare dataset
-- "clustered_healthcare.csv" – Clustered dataset
-- "requirements.txt" – Required Python libraries
+This project is developed for educational and analytical purposes only. It is not intended for medical diagnosis or clinical decision-making.
 
-How to Run
+---
 
-1. Clone this repository.
+<div align="center">
 
-2. Install dependencies:
-   
-   "pip install -r requirements.txt"
+### 🌟 Exploring Data. Discovering Patterns. Understanding Healthcare.
 
-3. Run the application:
-   
-   "streamlit run healthcare_app.py"
+**Made with ❤️ using Python & Machine Learning**
 
-Project Type
-
-Unsupervised Machine Learning | Healthcare Analytics
+</div>
